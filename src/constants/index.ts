@@ -110,16 +110,37 @@ interface WorkExperience {
   skills?: string[];
 }
 
+// Count calendar months inclusively, using the bank's local time for all visitors.
+function currentTenure(startYear: number, startMonth: number, now = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Asia/Riyadh",
+    year: "numeric",
+    month: "numeric",
+  }).formatToParts(now);
+  const year = Number(parts.find((part) => part.type === "year")?.value);
+  const month = Number(parts.find((part) => part.type === "month")?.value);
+  const total = (year - startYear) * 12 + month - startMonth + 1;
+  const years = Math.floor(total / 12);
+  const months = total % 12;
+
+  return [
+    years > 0 && `${years} ${years === 1 ? "yr" : "yrs"}`,
+    months > 0 && `${months} ${months === 1 ? "mo" : "mos"}`,
+  ]
+    .filter(Boolean)
+    .join(" ");
+}
+
 export const workExperiences: WorkExperience[] = [
   {
     id: 1,
     name: "Al Rajhi Bank",
-    employment: "Full-time · 6 mos",
+    employment: `Full-time · ${currentTenure(2026, 2)}`,
     icon: "/assets/rajhi.svg",
     roles: [
       {
         position: "Business Intelligence & Reporting Analyst",
-        duration: "Jul 2026 — Present · 1 mo",
+        duration: `Jul 2026 — Present · ${currentTenure(2026, 7)}`,
         location: "On-site",
       },
       {
