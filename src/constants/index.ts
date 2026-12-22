@@ -95,6 +95,7 @@ interface ExperienceRole {
   position: string;
   duration: string;
   location: string;
+  description?: string;
 }
 
 interface WorkExperience {
@@ -142,6 +143,8 @@ export const workExperiences: WorkExperience[] = [
         position: "Business Intelligence & Reporting Analyst",
         duration: `Jul 2026 — Present · ${currentTenure(2026, 7)}`,
         location: "On-site",
+        description:
+          "Built a daily performance dashboard used by 400+ relationship managers, covering ~300K customers and tracking KPIs against targets.",
       },
       {
         position: "IT GDP",

@@ -81,6 +81,11 @@ export const Experience = () => {
                             <h5>{role.position}</h5>
                             <p>{role.duration}</p>
                             <p>{role.location}</p>
+                            {role.description ? (
+                              <p className="experience-description">
+                                {role.description}
+                              </p>
+                            ) : null}
                           </div>
                         </div>
                       ))}
@@ -91,10 +96,9 @@ export const Experience = () => {
                       <p>{experience.duration}</p>
                       <p>{experience.location}</p>
                       {experience.description ? (
-                        <details className="experience-disclosure">
-                          <summary>View responsibilities</summary>
-                          <p>{experience.description}</p>
-                        </details>
+                        <p className="experience-description">
+                          {experience.description}
+                        </p>
                       ) : null}
                       <div className="experience-skills">
                         {experience.skills?.map((skill) => (
