@@ -81,10 +81,12 @@ export const Experience = () => {
                             <h5>{role.position}</h5>
                             <p>{role.duration}</p>
                             <p>{role.location}</p>
-                            {role.description ? (
-                              <p className="experience-description">
-                                {role.description}
-                              </p>
+                            {role.highlights ? (
+                              <ul className="experience-highlights">
+                                {role.highlights.map((highlight) => (
+                                  <li key={highlight}>{highlight}</li>
+                                ))}
+                              </ul>
                             ) : null}
                           </div>
                         </div>

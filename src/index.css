@@ -291,6 +291,10 @@ section {
     @apply mt-3 text-sm leading-relaxed text-white-600;
   }
 
+  .experience-highlights {
+    @apply mt-3 list-outside list-disc space-y-2 pl-4 text-sm leading-relaxed text-white-600;
+  }
+
   .experience-skills {
     @apply mt-4 flex flex-wrap gap-2;
   }

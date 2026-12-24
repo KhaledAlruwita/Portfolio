@@ -95,7 +95,7 @@ interface ExperienceRole {
   position: string;
   duration: string;
   location: string;
-  description?: string;
+  highlights?: string[];
 }
 
 interface WorkExperience {
@@ -143,8 +143,13 @@ export const workExperiences: WorkExperience[] = [
         position: "Business Intelligence & Reporting Analyst",
         duration: `Jul 2026 — Present · ${currentTenure(2026, 7)}`,
         location: "On-site",
-        description:
-          "Built a daily performance dashboard used by 400+ relationship managers, covering ~300K customers and tracking KPIs against targets.",
+        highlights: [
+          "Built a daily BI dashboard used by 400+ relationship managers and covering ~300K customers, tracking KPIs against targets.",
+          "Automated a full-day, 3-person reporting process into a 10-minute run using Python and SQL (Teradata).",
+          "Analyze customer and transaction data by segment to explain performance changes and support business decisions.",
+          "Deliver reports and insights directly to C-level executives and business stakeholders.",
+          "Building a departmental data warehouse, including ETL and data modeling, to standardize reporting (in progress).",
+        ],
       },
       {
         position: "IT GDP",
