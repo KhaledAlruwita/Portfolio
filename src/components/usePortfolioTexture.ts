@@ -137,11 +137,7 @@ class PortfolioRenderer {
     titleGradient.addColorStop(1, "#b9c5e9");
     context.fillStyle = titleGradient;
     context.font = `800 ${48 * scale}px "General Sans", Arial, sans-serif`;
-    context.fillText(
-      "Data Engineer & Analyst",
-      x + width / 2,
-      contentY + 162 * scale
-    );
+    context.fillText("Data Analyst", x + width / 2, contentY + 162 * scale);
 
     if (depth < 2) {
       context.fillStyle = "#aeb0b8";

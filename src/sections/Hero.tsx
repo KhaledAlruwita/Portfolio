@@ -23,7 +23,7 @@ export const Hero = ({ onExplore }: HeroProps) => {
         </p>
 
         <p className="hero_tag text-gray_gradient">
-          Data Engineer &amp; Analyst
+          Data Analyst | BI &amp; Data Engineering
         </p>
 
         <p className="mx-auto max-w-2xl text-center text-sm text-white-600 sm:text-base">
